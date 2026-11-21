@@ -1,13 +1,13 @@
 {
   "branch": "master",
-  "components": 2,
+  "version_parts": 2,
   "initial_version": "0.1",
   "sign": true,
-  "checks": [],
+  "preflight": [],
   "tools": [
     "git"
   ],
   "stages": [],
   "name": "Harlequin",
-  "publication": "Version tag for Git consumers; vim.org upload remains manual"
+  "success_message": "Version tag for Git consumers; vim.org upload remains manual"
 }
